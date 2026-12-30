@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/README.zh-CN.md
+!/Config.ps1
+!/Menu.ps1
+!/Recover.ps1
+!/Setup.ps1
+!/Test.ps1
+!/TestWindow.ps1
+!/Window.ps1
